@@ -1,0 +1,1048 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Publikasi Lowongan - JobConnect</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #101d38;
+            --blue: #2563eb;
+            --blue-dark: #1d4ed8;
+            --muted: #718096;
+            --light: #f5f8ff;
+            --border: #e7ecf4;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--navy);
+            background: white;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button, input, select, textarea {
+            font: inherit;
+        }
+
+        .container {
+            width: min(1160px, 90%);
+            margin: auto;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: -1.2px;
+        }
+
+        .logo span {
+            color: var(--blue);
+        }
+
+        .navlinks {
+            display: flex;
+            gap: 28px;
+            color: #64748b;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .navlinks a:hover {
+            color: var(--blue);
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--blue);
+            color: white;
+            padding: 14px 22px;
+            border-radius: 9px;
+            font-size: 14px;
+            font-weight: 700;
+            border: 0;
+            cursor: pointer;
+            transition: .3s ease;
+        }
+
+        .btn:hover {
+            background: var(--blue-dark);
+            transform: translateY(-2px);
+        }
+
+        /* HERO */
+        .hero {
+            background: var(--navy);
+            color: white;
+            padding: 75px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:after {
+            content: "";
+            position: absolute;
+            width: 450px;
+            height: 450px;
+            border-radius: 50%;
+            background: #2563eb30;
+            filter: blur(80px);
+            right: -100px;
+            top: -160px;
+        }
+
+        .hero-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            gap: 55px;
+            align-items: center;
+        }
+
+        .tag {
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            color: #9bbcff;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 53px;
+            line-height: 1.13;
+            letter-spacing: -2px;
+            margin: 19px 0;
+        }
+
+        .hero p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #c4d0e4;
+            max-width: 570px;
+        }
+
+        .hero .btn {
+            margin-top: 22px;
+        }
+
+        /* PRICE CARD */
+        .price-card {
+            background: white;
+            color: var(--navy);
+            padding: 30px;
+            border-radius: 19px;
+            box-shadow: 0 25px 70px #0003;
+        }
+
+        .price-card .label {
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--blue);
+            letter-spacing: 1px;
+        }
+
+        .price {
+            font-size: 43px;
+            font-weight: 800;
+            margin: 8px 0;
+            letter-spacing: -1px;
+        }
+
+        .price-card p {
+            color: #718096;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .price-card ul {
+            padding-left: 19px;
+            margin: 22px 0;
+            color: #526176;
+            font-size: 13px;
+            line-height: 2;
+        }
+
+        .price-card .btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* GENERAL SECTION */
+        section {
+            padding: 82px 0;
+        }
+
+        .head {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 42px;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            color: var(--blue);
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 34px;
+            letter-spacing: -1px;
+            margin: 12px 0;
+        }
+
+        .head p {
+            color: var(--muted);
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        /* FACILITIES */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 25px;
+            transition: .2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(15, 23, 42, .06);
+        }
+
+        .icon {
+            width: 47px;
+            height: 47px;
+            border-radius: 12px;
+            background: #edf3ff;
+            color: var(--blue);
+            display: grid;
+            place-items: center;
+            font-weight: 800;
+        }
+
+        .card h3 {
+            font-size: 16px;
+            margin: 18px 0 8px;
+        }
+
+        .card p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        /* PROCESS */
+        .process {
+            background: var(--light);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .process-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #e8edf5;
+        }
+
+        .number {
+            font-size: 12px;
+            color: var(--blue);
+            font-weight: 800;
+        }
+
+        .process-card h3 {
+            font-size: 16px;
+            margin: 12px 0 8px;
+        }
+
+        .process-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* FORM */
+        .form-section {
+            background: var(--navy);
+            color: white;
+        }
+
+        .form-layout {
+            display: grid;
+            grid-template-columns: .8fr 1.2fr;
+            gap: 55px;
+            align-items: start;
+        }
+
+        .form-intro h2 {
+            font-size: 37px;
+            line-height: 1.2;
+        }
+
+        .form-intro p {
+            color: #bdc9dc;
+            line-height: 1.8;
+            font-size: 14px;
+            margin-top: 17px;
+        }
+
+        .form-box {
+            background: white;
+            color: var(--navy);
+            padding: 30px;
+            border-radius: 18px;
+        }
+
+        .form-box h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-size: 21px;
+        }
+
+        .form-description {
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 24px;
+        }
+
+        .fields {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .field {
+            margin-bottom: 12px;
+        }
+
+        .full {
+            grid-column: 1 / -1;
+        }
+
+        label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #dce3ed;
+            border-radius: 8px;
+            font-size: 13px;
+            outline: none;
+            color: var(--navy);
+            background: white;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: var(--blue);
+            box-shadow: 0 0 0 3px #2563eb15;
+        }
+
+        textarea {
+            min-height: 95px;
+            resize: vertical;
+        }
+
+        .agree {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            color: #64748b;
+            font-size: 12px;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+
+        .agree input {
+            width: auto;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .form-box button {
+            width: 100%;
+        }
+
+        .success,
+        .error {
+            display: none;
+            padding: 13px;
+            border-radius: 8px;
+            margin-top: 14px;
+            font-size: 13px;
+        }
+
+        .success {
+            background: #e9f9ef;
+            color: #167346;
+        }
+
+        .error {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .notice {
+            font-size: 11px;
+            color: #94a3b8;
+            margin-top: 12px;
+            line-height: 1.7;
+        }
+
+        /* FAQ */
+        .faq {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        details {
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        summary {
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        details p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.8;
+            margin-top: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 27px 0;
+            color: #94a3b8;
+            border-top: 1px solid #e8edf5;
+            font-size: 12px;
+        }
+
+        footer .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 800px) {
+            .navlinks {
+                display: none;
+            }
+
+            .hero-grid,
+            .form-layout {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .cards,
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .form-box {
+                padding: 22px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .fields {
+                grid-template-columns: 1fr;
+            }
+
+            .full {
+                grid-column: auto;
+            }
+
+            footer .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .price {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="container navbar">
+        <a href="#" class="logo">Job<span>Connect</span></a>
+
+        <div class="navlinks">
+            <a href="#fasilitas">Fasilitas</a>
+            <a href="#proses">Proses</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+        <a href="#pengajuan" class="btn">Ajukan Lowongan</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container hero-grid">
+
+            <div>
+                <div class="tag">Special Trial Package · 7 Days</div>
+
+                <h1>
+                    Publikasikan Lowongan Kerja dan Jangkau Kandidat yang Tepat.
+                </h1>
+
+                <p>
+                    Mulai gunakan layanan publikasi lowongan JobConnect melalui
+                    paket uji coba dengan harga terjangkau. Cocok untuk perusahaan
+                    dan UMKM yang ingin mencoba platform kami.
+                </p>
+
+                <a href="#pengajuan" class="btn">
+                    Publikasikan Sekarang
+                </a>
+            </div>
+
+            <div class="price-card">
+                <div class="label">PAKET PUBLIKASI UJI COBA</div>
+
+                <div class="price">Rp25.000</div>
+
+                <p>Untuk satu lowongan kerja selama tujuh hari.</p>
+
+                <ul>
+                    <li>Publikasi 1 lowongan kerja</li>
+                    <li>Durasi tayang selama 7 hari</li>
+                    <li>Informasi posisi dan kualifikasi</li>
+                    <li>Tampil dalam pencarian JobConnect</li>
+                    <li>Penerimaan lamaran melalui platform</li>
+                    <li>Moderasi oleh admin sebelum tayang</li>
+                </ul>
+
+                <a href="#pengajuan" class="btn">Pilih Paket Ini</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- FASILITAS -->
+    <section id="fasilitas">
+        <div class="container">
+
+            <div class="head">
+                <div class="eyebrow">Fasilitas Paket</div>
+                <h2>Publikasikan lowongan dengan lebih praktis.</h2>
+                <p>
+                    Manfaatkan fitur JobConnect untuk menyampaikan informasi
+                    pekerjaan kepada pencari kerja.
+                </p>
+            </div>
+
+            <div class="cards">
+
+                <article class="card">
+                    <div class="icon">01</div>
+                    <h3>Publikasi Lowongan</h3>
+                    <p>
+                        Satu lowongan ditampilkan di website JobConnect
+                        selama tujuh hari setelah disetujui.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="icon">02</div>
+                    <h3>Informasi Pekerjaan</h3>
+                    <p>
+                        Tambahkan posisi, lokasi, jenis pekerjaan,
+                        deskripsi, dan persyaratan kandidat.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="icon">03</div>
+                    <h3>Penerimaan Lamaran</h3>
+                    <p>
+                        Kandidat dapat mengirimkan lamaran melalui
+                        fitur yang tersedia di platform.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ALUR PROSES -->
+    <section class="process" id="proses">
+        <div class="container">
+
+            <div class="head">
+                <div class="eyebrow">Alur Pemesanan</div>
+                <h2>Bagaimana cara menggunakan paket ini?</h2>
+                <p>
+                    Pengajuan akan melalui pemeriksaan admin sebelum
+                    lowongan diterbitkan.
+                </p>
+            </div>
+
+            <div class="process-grid">
+
+                <div class="process-card">
+                    <div class="number">STEP 01</div>
+                    <h3>Kirim Informasi Lowongan</h3>
+                    <p>
+                        Isi formulir pengajuan dengan data perusahaan
+                        dan detail posisi yang dibutuhkan.
+                    </p>
+                </div>
+
+                <div class="process-card">
+                    <div class="number">STEP 02</div>
+                    <h3>Verifikasi dan Pembayaran</h3>
+                    <p>
+                        Admin memeriksa informasi dan memberikan
+                        instruksi pembayaran setelah pengajuan disetujui.
+                    </p>
+                </div>
+
+                <div class="process-card">
+                    <div class="number">STEP 03</div>
+                    <h3>Lowongan Diterbitkan</h3>
+                    <p>
+                        Setelah pembayaran dikonfirmasi, lowongan
+                        diterbitkan selama tujuh hari.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM PENGAJUAN -->
+    <section class="form-section" id="pengajuan">
+        <div class="container form-layout">
+
+            <div class="form-intro">
+                <div class="eyebrow" style="color:#9bbcff">
+                    Mulai Publikasi
+                </div>
+
+                <h2>Siap membuka kesempatan kerja baru?</h2>
+
+                <p>
+                    Ajukan informasi lowongan perusahaanmu melalui
+                    formulir berikut. Tim admin JobConnect akan
+                    melakukan pemeriksaan sebelum publikasi.
+                </p>
+
+                <p>
+                    <b>Paket uji coba: Rp25.000</b><br>
+                    Satu lowongan · Tujuh hari
+                </p>
+            </div>
+
+            <div class="form-box">
+                <h3>Formulir Pengajuan Lowongan</h3>
+
+                <p class="form-description">
+                    Lengkapi seluruh informasi berikut dengan benar.
+                    Detail pengajuan akan diteruskan kepada admin melalui WhatsApp.
+                </p>
+
+                <form id="tripForm">
+
+                    <div class="fields">
+
+                        <div class="field">
+                            <label for="perusahaan">Nama Perusahaan / UMKM *</label>
+                            <input
+                                type="text"
+                                id="perusahaan"
+                                name="perusahaan"
+                                placeholder="Nama perusahaan"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="penanggungJawab">Nama Penanggung Jawab *</label>
+                            <input
+                                type="text"
+                                id="penanggungJawab"
+                                name="penanggungJawab"
+                                placeholder="Nama lengkap"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email *</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="nama@email.com"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="whatsapp">Nomor WhatsApp *</label>
+                            <input
+                                type="tel"
+                                id="whatsapp"
+                                name="whatsapp"
+                                placeholder="08xxxxxxxxxx"
+                                pattern="[0-9+\-\s]{9,16}"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="posisi">Posisi yang Dibutuhkan *</label>
+                            <input
+                                type="text"
+                                id="posisi"
+                                name="posisi"
+                                placeholder="Contoh: Staff Administrasi"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="lokasi">Lokasi Pekerjaan *</label>
+                            <input
+                                type="text"
+                                id="lokasi"
+                                name="lokasi"
+                                placeholder="Kota / Kabupaten"
+                                required
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="jenis">Jenis Pekerjaan *</label>
+                            <select id="jenis" name="jenis" required>
+                                <option value="">Pilih jenis pekerjaan</option>
+                                <option value="Full-time">Full-time</option>
+                                <option value="Part-time">Part-time</option>
+                                <option value="Magang">Magang</option>
+                                <option value="Freelance">Freelance</option>
+                                <option value="Kontrak">Kontrak</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="pendidikan">Pendidikan Minimal *</label>
+                            <input
+                                type="text"
+                                id="pendidikan"
+                                name="pendidikan"
+                                placeholder="Contoh: SMA/SMK"
+                                required
+                            >
+                        </div>
+
+                        <div class="field full">
+                            <label for="deskripsi">Deskripsi dan Tanggung Jawab *</label>
+                            <textarea
+                                id="deskripsi"
+                                name="deskripsi"
+                                placeholder="Jelaskan tugas dan tanggung jawab pekerjaan..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <div class="field full">
+                            <label for="kualifikasi">Kualifikasi Kandidat *</label>
+                            <textarea
+                                id="kualifikasi"
+                                name="kualifikasi"
+                                placeholder="Tuliskan persyaratan kandidat..."
+                                required
+                            ></textarea>
+                        </div>
+
+                    </div>
+
+                    <label class="agree">
+                        <input
+                            type="checkbox"
+                            id="persetujuan"
+                            name="persetujuan"
+                            required
+                        >
+                        <span>
+                            Saya menyatakan informasi lowongan benar dan
+                            bersedia mengikuti proses verifikasi admin JobConnect.
+                        </span>
+                    </label>
+
+                    <button class="btn" type="submit">
+                        Kirim Pengajuan Publikasi
+                    </button>
+
+                    <div class="success" id="success" role="status">
+                        Pengajuan siap diteruskan. Silakan lanjutkan melalui
+                        WhatsApp dan kirim pesan kepada admin JobConnect.
+                    </div>
+
+                    <div class="error" id="error" role="alert"></div>
+
+                    <div class="notice">
+                        Pengajuan belum otomatis dipublikasikan.
+                        Publikasi dilakukan setelah verifikasi admin
+                        dan konfirmasi pembayaran.
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+
+            <div class="head">
+                <div class="eyebrow">Informasi</div>
+                <h2>Pertanyaan yang sering diajukan.</h2>
+            </div>
+
+            <div class="faq">
+
+                <details>
+                    <summary>Berapa lama lowongan ditampilkan?</summary>
+                    <p>
+                        Lowongan ditampilkan selama tujuh hari setelah
+                        disetujui dan pembayaran dikonfirmasi.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Berapa jumlah lowongan dalam paket ini?</summary>
+                    <p>
+                        Paket uji coba mencakup satu lowongan kerja.
+                        Jika ingin mempublikasikan lowongan lainnya,
+                        perusahaan perlu mengajukan slot publikasi baru.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Apakah lowongan langsung diterbitkan setelah formulir dikirim?</summary>
+                    <p>
+                        Tidak. Admin akan memeriksa informasi lowongan
+                        terlebih dahulu. Setelah disetujui, perusahaan
+                        akan menerima instruksi pembayaran.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Apakah JobConnect menjamin perusahaan mendapatkan kandidat?</summary>
+                    <p>
+                        JobConnect menyediakan fasilitas publikasi dan
+                        penerimaan lamaran, tetapi tidak menjamin jumlah
+                        pelamar atau keberhasilan perekrutan.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Bagaimana cara mengirim pengajuan?</summary>
+                    <p>
+                        Isi formulir pengajuan. Setelah menekan tombol
+                        kirim, WhatsApp akan terbuka dengan detail
+                        perusahaan dan lowongan yang telah diisi.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Apakah pembayaran dilakukan sebelum verifikasi?</summary>
+                    <p>
+                        Tidak. Admin akan memeriksa informasi lowongan
+                        terlebih dahulu dan memberikan instruksi
+                        pembayaran setelah pengajuan disetujui.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <b>JobConnect</b>
+            <span>© 2026 JobConnect. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // GANTI DENGAN NOMOR WHATSAPP ADMIN JOBCONNECT
+        // Format: 62xxxxxxxxxxx, tanpa tanda + atau angka 0 di depan.
+        const NOMOR_WHATSAPP = "6281234567890";
+
+        const tripForm = document.getElementById("tripForm");
+        const successMessage = document.getElementById("success");
+        const errorMessage = document.getElementById("error");
+
+        tripForm.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            successMessage.style.display = "none";
+            errorMessage.style.display = "none";
+
+            if (!tripForm.reportValidity()) {
+                return;
+            }
+
+            // Periksa nomor WhatsApp admin
+            if (
+                NOMOR_WHATSAPP === "6281321127945" ||
+                !/^62[0-9]{8,15}$/.test(NOMOR_WHATSAPP)
+            ) {
+                errorMessage.textContent =
+                    "Nomor WhatsApp admin belum diatur. Silakan ganti NOMOR_WHATSAPP pada kode JavaScript.";
+
+                errorMessage.style.display = "block";
+                errorMessage.scrollIntoView({
+                    behavior: "smooth",
+                    block: "center"
+                });
+
+                return;
+            }
+
+            // Ambil data formulir
+            const perusahaan = document.getElementById("perusahaan").value.trim();
+            const penanggungJawab = document.getElementById("penanggungJawab").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const whatsapp = document.getElementById("whatsapp").value.trim();
+            const posisi = document.getElementById("posisi").value.trim();
+            const lokasi = document.getElementById("lokasi").value.trim();
+            const jenis = document.getElementById("jenis").value;
+            const pendidikan = document.getElementById("pendidikan").value.trim();
+            const deskripsi = document.getElementById("deskripsi").value.trim();
+            const kualifikasi = document.getElementById("kualifikasi").value.trim();
+
+            // Susun pesan WhatsApp
+            const pesan = `
+Halo Admin JobConnect, saya ingin mengajukan publikasi lowongan kerja melalui Paket Publikasi Uji Coba 7 Hari.
+
+DATA PERUSAHAAN
+Nama Perusahaan/UMKM: ${perusahaan}
+Penanggung Jawab: ${penanggungJawab}
+Email: ${email}
+Nomor WhatsApp: ${whatsapp}
+
+DETAIL LOWONGAN
+Posisi: ${posisi}
+Lokasi: ${lokasi}
+Jenis Pekerjaan: ${jenis}
+Pendidikan Minimal: ${pendidikan}
+
+Deskripsi dan Tanggung Jawab:
+${deskripsi}
+
+Kualifikasi Kandidat:
+${kualifikasi}
+
+DETAIL PAKET
+Nama Paket: Publikasi Lowongan Uji Coba
+Jumlah: 1 Lowongan
+Durasi: 7 Hari
+Harga: Rp25.000
+
+Saya menyetujui proses pemeriksaan dan moderasi oleh admin JobConnect sebelum lowongan diterbitkan.
+
+Mohon informasi mengenai hasil pemeriksaan dan instruksi pembayaran.
+
+Terima kasih.
+            `.trim();
+
+            const urlWhatsApp =
+                "https://wa.me/" +
+                NOMOR_WHATSAPP +
+                "?text=" +
+                encodeURIComponent(pesan);
+
+            // Buka WhatsApp
+            const whatsappWindow = window.open(urlWhatsApp, "_blank");
+
+            // Tampilkan informasi kepada pengguna
+            successMessage.style.display = "block";
+
+            if (!whatsappWindow) {
+                successMessage.textContent =
+                    "Detail pengajuan sudah disiapkan. Jika WhatsApp tidak terbuka, izinkan pop-up pada browser atau buka kembali melalui tombol kirim.";
+            }
+
+            successMessage.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+        });
+    </script>
+
+</body>
+</html>
