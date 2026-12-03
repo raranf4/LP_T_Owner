@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -528,9 +527,8 @@
 
 <body>
 
-    <!-- NAVBAR -->
     <nav class="container navbar">
-        <a href="#" class="logo">Job<span>Connect</span></a>
+        <a href="#" class="logo redirect-web">Job<span>Connect</span></a>
 
         <div class="navlinks">
             <a href="#fasilitas">Fasilitas</a>
@@ -538,10 +536,9 @@
             <a href="#faq">FAQ</a>
         </div>
 
-        <a href="#pengajuan" class="btn">Ajukan Lowongan</a>
+        <a href="#" class="btn redirect-web">Ajukan Lowongan</a>
     </nav>
 
-    <!-- HERO SECTION -->
     <header class="hero">
         <div class="container hero-grid">
 
@@ -558,7 +555,7 @@
                     dan UMKM yang ingin mencoba platform kami.
                 </p>
 
-                <a href="#pengajuan" class="btn">
+                <a href="#" class="btn redirect-web">
                     Publikasikan Sekarang
                 </a>
             </div>
@@ -579,13 +576,12 @@
                     <li>Moderasi oleh admin sebelum tayang</li>
                 </ul>
 
-                <a href="#pengajuan" class="btn">Pilih Paket Ini</a>
+                <a href="#" class="btn redirect-web">Pilih Paket Ini</a>
             </div>
 
         </div>
     </header>
 
-    <!-- FASILITAS -->
     <section id="fasilitas">
         <div class="container">
 
@@ -631,7 +627,6 @@
         </div>
     </section>
 
-    <!-- ALUR PROSES -->
     <section class="process" id="proses">
         <div class="container">
 
@@ -677,7 +672,6 @@
         </div>
     </section>
 
-    <!-- FORM PENGAJUAN -->
     <section class="form-section" id="pengajuan">
         <div class="container form-layout">
 
@@ -714,69 +708,39 @@
 
                         <div class="field">
                             <label for="perusahaan">Nama Perusahaan / UMKM *</label>
-                            <input
-                                type="text"
-                                id="perusahaan"
-                                name="perusahaan"
-                                placeholder="Nama perusahaan"
-                                required
-                            >
+                            <input type="text" id="perusahaan" name="perusahaan"
+                                placeholder="Nama perusahaan" required>
                         </div>
 
                         <div class="field">
                             <label for="penanggungJawab">Nama Penanggung Jawab *</label>
-                            <input
-                                type="text"
-                                id="penanggungJawab"
-                                name="penanggungJawab"
-                                placeholder="Nama lengkap"
-                                required
-                            >
+                            <input type="text" id="penanggungJawab" name="penanggungJawab"
+                                placeholder="Nama lengkap" required>
                         </div>
 
                         <div class="field">
                             <label for="email">Email *</label>
-                            <input
-                                type="email"
-                                id="email"
-                                name="email"
-                                placeholder="nama@email.com"
-                                required
-                            >
+                            <input type="email" id="email" name="email"
+                                placeholder="nama@email.com" required>
                         </div>
 
                         <div class="field">
                             <label for="whatsapp">Nomor WhatsApp *</label>
-                            <input
-                                type="tel"
-                                id="whatsapp"
-                                name="whatsapp"
+                            <input type="tel" id="whatsapp" name="whatsapp"
                                 placeholder="08xxxxxxxxxx"
-                                pattern="[0-9+\-\s]{9,16}"
-                                required
-                            >
+                                pattern="[0-9+\-\s]{9,16}" required>
                         </div>
 
                         <div class="field">
                             <label for="posisi">Posisi yang Dibutuhkan *</label>
-                            <input
-                                type="text"
-                                id="posisi"
-                                name="posisi"
-                                placeholder="Contoh: Staff Administrasi"
-                                required
-                            >
+                            <input type="text" id="posisi" name="posisi"
+                                placeholder="Contoh: Staff Administrasi" required>
                         </div>
 
                         <div class="field">
                             <label for="lokasi">Lokasi Pekerjaan *</label>
-                            <input
-                                type="text"
-                                id="lokasi"
-                                name="lokasi"
-                                placeholder="Kota / Kabupaten"
-                                required
-                            >
+                            <input type="text" id="lokasi" name="lokasi"
+                                placeholder="Kota / Kabupaten" required>
                         </div>
 
                         <div class="field">
@@ -793,44 +757,29 @@
 
                         <div class="field">
                             <label for="pendidikan">Pendidikan Minimal *</label>
-                            <input
-                                type="text"
-                                id="pendidikan"
-                                name="pendidikan"
-                                placeholder="Contoh: SMA/SMK"
-                                required
-                            >
+                            <input type="text" id="pendidikan" name="pendidikan"
+                                placeholder="Contoh: SMA/SMK" required>
                         </div>
 
                         <div class="field full">
                             <label for="deskripsi">Deskripsi dan Tanggung Jawab *</label>
-                            <textarea
-                                id="deskripsi"
-                                name="deskripsi"
+                            <textarea id="deskripsi" name="deskripsi"
                                 placeholder="Jelaskan tugas dan tanggung jawab pekerjaan..."
-                                required
-                            ></textarea>
+                                required></textarea>
                         </div>
 
                         <div class="field full">
                             <label for="kualifikasi">Kualifikasi Kandidat *</label>
-                            <textarea
-                                id="kualifikasi"
-                                name="kualifikasi"
+                            <textarea id="kualifikasi" name="kualifikasi"
                                 placeholder="Tuliskan persyaratan kandidat..."
-                                required
-                            ></textarea>
+                                required></textarea>
                         </div>
 
                     </div>
 
                     <label class="agree">
-                        <input
-                            type="checkbox"
-                            id="persetujuan"
-                            name="persetujuan"
-                            required
-                        >
+                        <input type="checkbox" id="persetujuan"
+                            name="persetujuan" required>
                         <span>
                             Saya menyatakan informasi lowongan benar dan
                             bersedia mengikuti proses verifikasi admin JobConnect.
@@ -860,7 +809,6 @@
         </div>
     </section>
 
-    <!-- FAQ -->
     <section id="faq">
         <div class="container">
 
@@ -928,7 +876,6 @@
         </div>
     </section>
 
-    <!-- FOOTER -->
     <footer>
         <div class="container">
             <b>JobConnect</b>
@@ -936,11 +883,16 @@
         </div>
     </footer>
 
-    <!-- JAVASCRIPT -->
     <script>
-        // GANTI DENGAN NOMOR WHATSAPP ADMIN JOBCONNECT
-        // Format: 62xxxxxxxxxxx, tanpa tanda + atau angka 0 di depan.
+        const WEBSITE_UTAMA = "https://domain-website-utama.com";
+
         const NOMOR_WHATSAPP = "6281234567890";
+
+        document.querySelectorAll(".redirect-web").forEach(function(link) {
+            link.href = WEBSITE_UTAMA;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+        });
 
         const tripForm = document.getElementById("tripForm");
         const successMessage = document.getElementById("success");
@@ -956,11 +908,7 @@
                 return;
             }
 
-            // Periksa nomor WhatsApp admin
-            if (
-                NOMOR_WHATSAPP === "6281321127945" ||
-                !/^62[0-9]{8,15}$/.test(NOMOR_WHATSAPP)
-            ) {
+            if (!/^62[0-9]{8,15}$/.test(NOMOR_WHATSAPP)) {
                 errorMessage.textContent =
                     "Nomor WhatsApp admin belum diatur. Silakan ganti NOMOR_WHATSAPP pada kode JavaScript.";
 
@@ -973,7 +921,6 @@
                 return;
             }
 
-            // Ambil data formulir
             const perusahaan = document.getElementById("perusahaan").value.trim();
             const penanggungJawab = document.getElementById("penanggungJawab").value.trim();
             const email = document.getElementById("email").value.trim();
@@ -985,7 +932,6 @@
             const deskripsi = document.getElementById("deskripsi").value.trim();
             const kualifikasi = document.getElementById("kualifikasi").value.trim();
 
-            // Susun pesan WhatsApp
             const pesan = `
 Halo Admin JobConnect, saya ingin mengajukan publikasi lowongan kerja melalui Paket Publikasi Uji Coba 7 Hari.
 
@@ -1026,10 +972,8 @@ Terima kasih.
                 "?text=" +
                 encodeURIComponent(pesan);
 
-            // Buka WhatsApp
             const whatsappWindow = window.open(urlWhatsApp, "_blank");
 
-            // Tampilkan informasi kepada pengguna
             successMessage.style.display = "block";
 
             if (!whatsappWindow) {
